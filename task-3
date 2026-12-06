@@ -1,0 +1,63 @@
+#task-3
+const myName = "salma"; //string
+const country = "Egypt"; //string
+let nickname = "nabicro"; //string
+let age = 19; //number
+const birthdate = 20070906; //number
+const idStudent = 2520475; //number
+let Student = true; //boolean
+let salma;
+let selectedCoupon = null; // لسه مفيش كوبون مختار
+
+
+console.log(myName);
+console.log(age);
+console.log(birthdate);
+console.log(score);
+console.log(nickname);
+console.log(Student);
+console.log(idStudent);
+console.log(country);
+console.log(salma); // undefined
+
+
+const myName = "salma";
+let age = 19;
+const city = "alex";
+let favfood = "banny";
+const birthdate = "2007-09-06";
+let score = 0;
+let nickname = "nabicro";
+let Student = true;
+const idStudent = 2520475;
+const country = "Egypt";
+
+console.log(typeof myName);    // "string"
+console.log(typeof age);       // "number"
+console.log(typeof city);      // "string"
+console.log(typeof favfood);   // "string"
+console.log(typeof birthdate); // "string"
+console.log(typeof score);     // "number"
+console.log(typeof nickname);  // "string"
+console.log(typeof Student);   // "boolean"
+console.log(typeof idStudent); // "number"
+console.log(typeof country);   // "string"
+
+//هنا مره من number ل string
+let score = 0;
+
+console.log(score);                // 0     
+console.log(typeof score);         // "number" 
+
+console.log(String(score));        // "0"     
+console.log(typeof String(score)); // "string" 
+
+//هنا مره من string ل number
+
+let score = "0";
+
+console.log(score);                // "0"  
+console.log(typeof score);         // "string" 
+
+console.log(Number(score));        // 0     
+console.log(typeof Number(score)); // "Number" 
