@@ -1,0 +1,40 @@
+task-6
+let score = 85;
+
+if (score >= 90) {
+  console.log("A");
+} else if (score >= 80) {
+  console.log("B");
+} else if (score >= 70) {
+  console.log("C");
+} else if (score >= 60) {
+  console.log("D");
+} else {
+  console.log("F");
+}
+
+let year = 2024;
+
+if ((year % 4 === 0 && year % 100 !== 0) || year % 400 === 0) {
+  console.log("Leap year");
+} else {
+  console.log("Not a leap year");
+}
+
+let day = "Friday";
+
+switch (day) {
+  case "Friday":
+  case "Saturday":
+    console.log("Weekend");
+    break;
+  case "Sunday":
+  case "Monday":
+  case "Tuesday":
+  case "Wednesday":
+  case "Thursday":
+    console.log("Weekday");
+    break;
+  default:
+    console.log("Invalid day");
+}
