@@ -1,0 +1,13 @@
+let secret = Math.floor(Math.random() * 100) + 1;
+let guess = Number(prompt("Guess a number between 1 and 100:"));
+
+while (guess !== secret) {
+  if (guess > secret) {
+    console.log("Too high");
+  } else {
+    console.log("Too low");
+  }
+  guess = Number(prompt("Try again:"));
+}
+
+console.log("Correct!");
