@@ -1,0 +1,29 @@
+let number = 6 ;
+for (let i = 1 ; i <= 10 ; i++ ){
+    console.log(number + "x" + i + "=" + (number*i));
+}
+____________________________________
+
+let num = 1 ;
+let sum = 0 ;
+while(num <= 100){
+sum += num ;
+num++;
+}
+console.log("sum for 1 to 100:",sum);
+___________________________________
+
+let n = 1;
+
+do {
+  if (n % 3 === 0 && n % 5 === 0) {
+    console.log("FizzBuzz");
+  } else if (n % 3 === 0) {
+    console.log("Fizz");
+  } else if (n % 5 === 0) {
+    console.log("Buzz");
+  } else {
+    console.log(n);
+  }
+  n++;
+} while (n <= 100);
